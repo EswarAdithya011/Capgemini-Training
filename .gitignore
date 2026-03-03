@@ -1,0 +1,23 @@
+# Eclipse
+.metadata/
+Servers/
+.settings/
+.project
+.classpath
+
+# Logs
+*.log
+
+# Maven
+target/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Java compiled files
+*.class
+bin/
+
+# VS Code
+.vscode/
